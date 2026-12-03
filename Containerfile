@@ -4,7 +4,7 @@ LABEL maintainer="LSIT Systems <lsitops@ucsb.edu>"
 
 USER root
 
-RUN conda install \
+RUN mamba install \
     r-agricolae \
     r-beanplot \
     r-car \
